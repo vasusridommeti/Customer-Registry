@@ -201,3 +201,4 @@ This project demonstrates practical implementation of:
 - State Management using React Hooks
 - Secure Password Hashing
 - Responsive User Interface Design
+Project maintained by Vasusri Dommeti
